@@ -1,0 +1,15 @@
+{
+  "name": "navbatbot",
+  "version": "1.0.0",
+  "description": "Telegram navbat bot - Node.js + Telegraf + SQLite",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "node-cron": "^3.0.3",
+    "telegraf": "^4.16.3"
+  }
+}
